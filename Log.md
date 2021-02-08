@@ -1,6 +1,6 @@
 Welcome to the decodingthebrain wiki!
 
-Day 1 (02/02/2021):
+# Day 1 (02/02/2021):
 
 Added libraries:
 * import scipy.io as sio
@@ -15,3 +15,11 @@ With this in mind, we conclude that the best model to use is LSTM to have memory
 We will be using pytorch to implement these. 
 
 One thing to consider -> Export the Lines to an image and then use a convolutional network on that instead. 
+
+# Day 2 (08/02/2021):
+
+We used MatPlotLib to visualize the data and concluded there isn't major spikes on the different labels.
+
+We have created a function averageSensorLocal, which takes a single trial data and calculates the average values of 3 consecutive sensors, which are placed in the same region (as specified in the Data description).
+
+We have decided on attempting to use Convolutional Neural Networks as a model, together with LSTMs as discussed previously. 
