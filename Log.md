@@ -23,3 +23,17 @@ We used MatPlotLib to visualize the data and concluded there isn't major spikes 
 We have created a function averageSensorLocal, which takes a single trial data and calculates the average values of 3 consecutive sensors, which are placed in the same region (as specified in the Data description).
 
 We have decided on attempting to use Convolutional Neural Networks as a model, together with LSTMs as discussed previously. 
+
+
+# Day 3 (15/02/2021):
+
+Started on implementing the Convolutional Network using PyTorch and this reference: https://adventuresinmachinelearning.com/convolutional-neural-networks-tutorial-in-pytorch/
+
+Currently creating our own child class of Dataset using this reference: https://pytorch.org/tutorials/beginner/data_loading_tutorial.html
+
+Ran into issues with installing torchvision, Tiago fixed it by
+* Creating a new environment in Anaconda
+* Run "conda install pytorch torchvision cudatoolkit=10.2 -c pytorch"
+* Install scipy using "conda install scipy"
+* Install matplotlib using "conda install matplotlib"
+* That should work!
