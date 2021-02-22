@@ -37,3 +37,8 @@ Ran into issues with installing torchvision, Tiago fixed it by
 * Install scipy using "conda install scipy"
 * Install matplotlib using "conda install matplotlib"
 * That should work!
+
+# Day 4 (22/02/2021):
+
+We created the BrainDataset object that stores the data
+We set up an initial convolutional neural network, but the dimensions were way too big so they need to be reduced (in order to not crash any computers)
