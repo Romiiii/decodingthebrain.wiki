@@ -42,3 +42,13 @@ Ran into issues with installing torchvision, Tiago fixed it by
 
 We created the BrainDataset object that stores the data
 We set up an initial convolutional neural network, but the dimensions were way too big so they need to be reduced (in order to not crash any computers)
+
+
+# Day 5 (11/04/2021):
+
+Since the computer crashed last time we reduced the dimensionality
+We added a function maxPoolSensors that takes the max values over time of sensors
+This seemed to preserve the main peaks of the data and looks promising
+
+We then tried to run the neural network on a 100 trails, but the dimensionality of the model seems to not match the dimensionality of the data correctly
+Our homework for next time is to both figure out what dimensions should be used in the neural network model and why
