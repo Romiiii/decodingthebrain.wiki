@@ -53,3 +53,11 @@ This seemed to preserve the main peaks of the data and looks promising.
 We then tried to run the neural network on a 100 trails, but the dimensionality of the model seems to not match the dimensionality of the data correctly.
 Our homework for next time is to both figure out what dimensions should be used in the neural network model and why.
 Reading: https://towardsdatascience.com/pytorch-layer-dimensions-what-sizes-should-they-be-and-why-4265a41e01fd
+
+# Day 6 (05/05/2021):
+
+To resolve the issue of dimensional we used print statements in the forward method within the model, this gave us the dimensionality of the data after the convolutional steps.
+
+Following that we ensured that we train our model using all the data available. This was done by simply extending the original array with all the subject files we have. 
+
+We will now run the model overnight and use the Test data to see the accuracy we currently get and will then tune the network base on the results.  
